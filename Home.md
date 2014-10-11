@@ -28,6 +28,19 @@
 * [pcDuino3 Interface Diagram](pcDuino3_Interface_Diagram2.jpg)
 * [pcDuino3 Schematic](pcDuino3-schematic.pdf)
 
+## SATA Interface
+
+1. Connect the HDD SATA data and power cable to the HDD. This will require that the enclosure acrylic platform flex slightly (next revision of the case will give the HDD a slightly higher clearance).
+1. Connect the HDD SATA data cable to the pcDuino SATA host connector.
+1. Connect the HDD SATA power cable to the SATA POWER 2-pin female JST-PH connector.
+1. At the command prompt type `cat /proc/scsi/scsi` and confirm the HDD was detected.
+```
+Attached devices:
+Host: scsi0 Channel: 00 Id: 00 Lun: 00
+  Vendor: ATA      Model: WDC WD10SPCX-60H Rev: 01.0
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+```
+
 ## Arduino-like Programming
 
 1. [pcDuino C Library using Arduino syntax](https://github.com/pcduino/c_environment)
