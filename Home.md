@@ -41,6 +41,10 @@ Host: scsi0 Channel: 00 Id: 00 Lun: 00
   Type:   Direct-Access                    ANSI  SCSI revision: 05
 ```
 
+Format HDD with proper 4k physical sector alignment.
+
+1. `echo "2048,," | sudo sfdisk -uS /dev/sda`
+
 ## Arduino-like Programming
 
 1. [pcDuino C Library using Arduino syntax](https://github.com/pcduino/c_environment)
