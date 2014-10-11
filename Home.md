@@ -7,7 +7,7 @@
 
 ## Getting Started
 
-1. [Enclosure Assembly Instructions](enclosure_assembly_instructions.pdf)
+1. Follow [enclosure assembly instructions](enclosure_assembly_instructions.pdf).
 1. Connect a monitor to the HDMI port.
 1. Connect a mouse and keyboard to the USB port.
 1. Connect the 5V/2A micro-USB wall adapter (either "A" or "NA" port) to the DC In / Power In USB host port.
