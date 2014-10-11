@@ -20,7 +20,7 @@
 
 ### Recommended Configuration
 
-1. Disable your screen saver by opening a terminal and entering `sed -i 's/xscreensaver.mode:.*/xscreensaver.mode:\ off/' ~/.xscreensaver`.
+1. Disable your screen saver by opening a terminal and entering `sed -i 's/mode:.*/mode:\ off/' ~/.xscreensaver`.
 
 ## Arduino-like Programming
 
