@@ -10,7 +10,7 @@
 1. Connect a monitor to the HDMI port.
 1. Connect a mouse and keyboard to the USB port.
 1. Connect the 5V/2A micro-USB wall adapter to the DC In / Power In USB host port.
-[pcDuino Power](http://cnlearn.linksprite.com/wp-content/uploads/2014/04/pcDuino+v3%E6%B5%8B%E8%AF%84-3-565.png)
+![pcDuino Power](http://cnlearn.linksprite.com/wp-content/uploads/2014/04/pcDuino+v3%E6%B5%8B%E8%AF%84-3-565.png)
 1. If this is the first time booting this root file system, allow the startup script to expand your root file system to maximize your NAND usage.
 
 ## (L)Ubuntu
@@ -21,6 +21,12 @@
 ### Recommended Configuration
 
 1. Disable your screen saver by opening a terminal and entering `sed -i 's/mode:.*/mode:\ off/' ~/.xscreensaver`.
+
+## Specifications
+
+* [Enclosure Assembly Instructions](enclosure_assembly_instructions.pdf)
+* [pcDuino3 Interface Diagram](pcDuino3_Interface_Diagram2.jpg)
+* [pcDuino3 Schematic](pcDuino3-schematic.pdf)
 
 ## Arduino-like Programming
 
