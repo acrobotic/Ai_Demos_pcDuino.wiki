@@ -33,6 +33,7 @@
 1. Connect the HDD SATA data and power cable to the HDD. This will require that the enclosure acrylic platform flex slightly (next revision of the case will give the HDD a slightly higher clearance).
 1. Connect the HDD SATA data cable to the pcDuino SATA host connector.
 1. Connect the HDD SATA power cable to the SATA POWER 2-pin female JST-PH connector.
+  * Be sure to use the 2 A power supply. USB controllers are limited to 500 mA for USB 2.0 and 900 mA for USB 3.0. 
 1. At the command prompt type `cat /proc/scsi/scsi` and confirm the HDD was detected.
 ```
 Attached devices:
@@ -75,3 +76,4 @@ Some things to keep in mind when developing with Arduino on the pcDuino.
 ### SPI
 
 * SPI maximum clock frequency is 200 MHz.
+
