@@ -14,6 +14,27 @@
 ![pcDuino Power](http://cnlearn.linksprite.com/wp-content/uploads/2014/04/pcDuino+v3%E6%B5%8B%E8%AF%84-3-565.png)
 1. If this is the first time booting this root file system, allow the startup script to expand your root file system to maximize your NAND usage.
 
+### Current IP Address
+
+Create the following [Upstart](http://upstart.ubuntu.com/) job so that the current IP address is said over the audio jack when the network is configured on boot. 
+
+* Create the file at `/etc/init/net_say_ip.conf`.
+```bash
+description   "Say the current IP address over the audio jack."
+
+start on net-device-up
+
+task
+
+script
+  MY_IP=`hostname -I | sed -e 's/\./ dot /g' -e 's/[0123456789]/ & /g'`
+  echo "Hello, this is pcDuino and my I P address is $MY_IP" | /usr/bin/festival --tts
+end script
+```
+
+* Install the following dependencies.
+`sudo apt-get install festival festvox-kallpc16k`
+
 ## (L)Ubuntu
 
 * The default user/password is 'ubuntu'/'ubuntu'.
