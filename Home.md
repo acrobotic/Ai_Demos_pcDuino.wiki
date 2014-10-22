@@ -28,7 +28,7 @@ task
 
 script
   MY_IP=`hostname -I | sed -e 's/\./ dot /g' -e 's/[0123456789]/ & /g'`
-  echo "Hello, this is pcDuino and my I P address is $MY_IP" | /usr/bin/festival --tts
+  echo "Hello, this is P C Duino. My I P address is $MY_IP" | /usr/bin/festival --tts
 end script
 ```
 
