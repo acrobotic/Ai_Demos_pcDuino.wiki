@@ -43,6 +43,7 @@ end script
 ### Recommended Configuration
 
 1. Disable your screen saver by opening a terminal and entering `sed -i 's/mode:.*/mode:\ off/' ~/.xscreensaver`.
+1. Set your timezone using `sudo dpkg-reconfigure tzdate`.
 
 ## Specifications
 
