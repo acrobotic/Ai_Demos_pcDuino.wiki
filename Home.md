@@ -14,7 +14,7 @@
 ![pcDuino Power](http://cnlearn.linksprite.com/wp-content/uploads/2014/04/pcDuino+v3%E6%B5%8B%E8%AF%84-3-565.png)
 1. If this is the first time booting this root file system, allow the startup script to expand your root file system to maximize your NAND usage.
 
-### Current IP Address
+### Speak IP Address On Boot
 
 Create the following [Upstart](http://upstart.ubuntu.com/) job so that the current IP address is said over the audio jack when the network is configured on boot. 
 
